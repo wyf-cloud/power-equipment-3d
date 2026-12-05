@@ -1,0 +1,54 @@
+/* Fullscreen includes the workbench, not the surrounding specification page. */
+#fullscreen-toggle .switch-track{flex:none}
+#workbench[data-fullscreen]{
+  position:fixed;inset:0;width:100%;height:100%;min-height:0;max-width:none;max-height:none;margin:0;
+  grid-template-columns:minmax(0,1fr) clamp(260px,25vw,355px);grid-template-rows:minmax(0,1fr);
+  border:0;border-radius:0;box-shadow:none;padding-right:clamp(10px,1.6vw,24px);
+}
+#workbench[data-fullscreen=window]{z-index:1000;height:100dvh}
+html.viewer-window-fullscreen,html.viewer-window-fullscreen body{overflow:hidden;overscroll-behavior:none}
+#workbench[data-fullscreen] > .stage{height:auto;min-height:0}
+#workbench[data-fullscreen] > .controls{
+  max-height:calc(100% - 32px);margin:0;overflow:auto;overscroll-behavior:contain;
+  scrollbar-color:#547985 #182e3a;scrollbar-width:thin;
+}
+.fullscreen-panel-note{display:none}
+#workbench[data-fullscreen][data-principle=on] .controls{align-self:start;margin-top:16px}
+#workbench[data-fullscreen][data-principle=on] #explosion-controls > .panel-top{display:flex!important;opacity:1}
+#workbench[data-fullscreen][data-principle=on] .controls > :not(#explosion-controls,.fullscreen-panel-note){display:none}
+#workbench[data-fullscreen][data-principle=on] .fullscreen-panel-note{display:block}
+.fullscreen-panel-note p{font-size:13px;color:var(--soft);margin:12px 0 8px}
+.fullscreen-panel-note button{
+  min-height:38px;padding:6px 12px;border:1px solid var(--edge);border-radius:8px;
+  background:#264f59;color:var(--accent);font-size:13px;font-weight:650;
+}
+.fullscreen-panel-note button:hover{background:#33606d}
+@media(max-width:780px) and (orientation:portrait),(max-width:620px){
+  #workbench[data-fullscreen]{
+    grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) clamp(146px,42%,310px);padding:0;
+  }
+  #workbench[data-fullscreen] > .controls{
+    align-self:stretch;max-height:none;margin:0 8px 8px;padding:13px 15px;border-radius:12px;
+  }
+  #workbench[data-fullscreen] .panel-top{padding-bottom:8px}
+  #workbench[data-fullscreen] .panel-top h2{font-size:17px}
+  #workbench[data-fullscreen] .master{padding-block:10px}
+  #workbench[data-fullscreen] .master output{font-size:32px}
+  #workbench[data-fullscreen] .presets{margin-top:8px}
+  #workbench[data-fullscreen][data-principle=on]{grid-template-rows:minmax(0,1fr) auto}
+  #workbench[data-fullscreen][data-principle=on] > .controls{margin-top:0;max-height:36dvh}
+  #workbench[data-fullscreen][data-principle=on] #explosion-controls > .panel-top{padding-bottom:6px}
+  #workbench[data-fullscreen][data-principle=on] #dc-variants{margin-block:6px 0}
+  .fullscreen-panel-note{margin-top:6px}
+  #workbench[data-fullscreen][data-principle=on] .fullscreen-panel-note{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .fullscreen-panel-note p{margin:0;font-size:11px}
+  .fullscreen-panel-note button{flex:none;min-height:36px;padding-inline:8px;font-size:12px}
+}
+@media(max-width:650px){
+  #fullscreen-toggle{font-size:11.5px;min-height:34px}
+  .stage-bottom:has(#fullscreen-toggle) #orientation{width:44px;height:auto}
+}
+@media(max-width:420px){
+  /* Keep the timer and both switches in one row even at 320 CSS px. */
+  .principle-meta .principle-edition{display:none}
+}

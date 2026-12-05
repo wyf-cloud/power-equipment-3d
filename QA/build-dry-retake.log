@@ -1,0 +1,877 @@
+00:00.375  blend            | Read blend: "<workspace>\商业级产品重建\商业级交付V2_续作_20261127_082159\三相干式变压器_交互爆炸图.blend"
+<workspace>\工作原理·九款复检重制\src\rebuild.py:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  main.world=bpy.data.worlds.new('原理摄影棚');main.world.use_nodes=True
+BlenderMCP addon registered
+Info: Saved as "三相干式变压器 · 原理复检.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+18:45:50 | INFO: Starting glTF 2.0 export
+18:45:50 | INFO: Extracting primitive: A一次绕组支路｜导体
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A二次绕组支路｜导体
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜一次引接片
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜二次引接片
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.001
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.002
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.003
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.004
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.005
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.006
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.007
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.008
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.009
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.010
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.011
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.012
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.013
+18:45:50 | INFO: Primitives created: 1
+18:45:50 | INFO: Extracting primitive: A｜内层二次铜.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜内层二次铜.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜内层二次铜.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜内层二次铜.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜内层二次铜.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜外层一次铜.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜独立绝缘隔层
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜绕组外壳保留一侧
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜轴向压板
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: A｜轴向压板.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B一次绕组支路｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B二次绕组支路｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜一次引接片
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜二次引接片
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜内层二次铜.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜外层一次铜.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜独立绝缘隔层
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜绕组外壳保留一侧
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜轴向压板
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: B｜轴向压板.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C一次绕组支路｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C二次绕组支路｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜一次引接片
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜二次引接片
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜内层二次铜.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜外层一次铜.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜独立绝缘隔层
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜绕组外壳保留一侧
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜轴向压板
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: C｜轴向压板.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜端头
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜端头.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜端头.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜端头｜六角紧固件
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜端头｜六角紧固件.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜端头｜六角紧固件.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜绝缘伞裙.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜螺杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜螺杆.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 一次套管｜螺杆.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜端头
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜端头.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜端头.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜端头｜六角紧固件
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜端头｜六角紧固件.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜端头｜六角紧固件.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜绝缘伞裙.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜螺杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜螺杆.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次套管｜螺杆.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次端子至负载开关 1｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次端子至负载开关 2｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次端子至负载开关 3｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载剖体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜动导杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜动触面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜固定导杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜极柱端台
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜极柱端台.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜模塑绝缘背托
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜进线导柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜隔弧壁
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜隔弧壁.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 1｜静触面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜动导杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜动触面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜固定导杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜极柱端台
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜极柱端台.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜模塑绝缘背托
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜进线导柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜隔弧壁
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜隔弧壁.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 2｜静触面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜动导杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜动触面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜固定导杆
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜极柱端台
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜极柱端台.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜模塑绝缘背托
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜进线导柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜隔弧壁
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜隔弧壁.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 二次负载联动 3｜静触面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A一次绕组截面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A一次绕组截面.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A一次绕组截面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A一次绕组截面.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A一次绕组截面.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A一次绕组支路
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A二次绕组截面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A二次绕组截面.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A二次绕组截面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A二次绕组截面.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A二次绕组截面.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜A二次绕组支路
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B一次绕组截面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B一次绕组截面.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B一次绕组截面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B一次绕组截面.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B一次绕组截面.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B一次绕组支路
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B二次绕组截面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B二次绕组截面.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B二次绕组截面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B二次绕组截面.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B二次绕组截面.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜B二次绕组支路
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C一次绕组截面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C一次绕组截面.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C一次绕组截面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C一次绕组截面.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C一次绕组截面.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C一次绕组支路
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C二次绕组截面
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C二次绕组截面.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C二次绕组截面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C二次绕组截面.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C二次绕组截面.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜C二次绕组支路
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜二次端子至负载开关 1
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜二次端子至负载开关 2
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜二次端子至负载开关 3
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜二次负载联动 1 已闭合
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜二次负载联动 2 已闭合
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜二次负载联动 3 已闭合
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜感应电压示意｜开路也有电压
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜负载引出 1
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜负载引出 2
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 信号｜负载引出 3
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 前饰口
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 台面底座
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 感应电压示意｜开路也有电压｜灯座
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜1号柱 + 0.28
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜1号柱 + 0.58
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜1号柱 - 0.28
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜1号柱 - 0.58
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜2号柱 + 0.28
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜2号柱 + 0.58
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜2号柱 - 0.28
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜2号柱 - 0.58
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜3号柱 + 0.28
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜3号柱 + 0.58
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜3号柱 - 0.28
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜3号柱 - 0.58
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭1 + 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭1 + 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭1 - 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭1 - 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭2 + 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭2 + 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭2 - 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜上轭2 - 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭1 + 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭1 + 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭1 - 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭1 - 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭2 + 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭2 + 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭2 - 0.19
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 磁通｜下轭2 - 0.53
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载引出 1｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载引出 2｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载引出 3｜导体
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 1
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 1｜六角紧固件
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 1｜绝缘底
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 2
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 2｜六角紧固件
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 2｜绝缘底
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 3
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 3｜六角紧固件
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 负载端 3｜绝缘底
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 通风叶片
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 通风叶片.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 通风叶片.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 通风叶片.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 通风叶片.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 通风叶片.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜1号柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜2号柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜3号柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜上轭1
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜上轭2
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜下轭1
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 铁芯内嵌轨｜下轭2
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.019
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.020
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.021
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.022
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.023
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.024
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.025
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.026
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.027
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.028
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.029
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.030
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.031
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.032
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.033
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.034
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.035
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.036
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.037
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.038
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.039
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.040
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.041
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.042
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.043
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜芯柱.044
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.001
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.003
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.004
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.005
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.006
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.007
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.008
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.009
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.010
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.011
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.012
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.013
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.014
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.015
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.016
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.017
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.018
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.019
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.020
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.021
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.022
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.023
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.024
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.025
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.026
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.027
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.028
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 闭合硅钢片｜铁轭.029
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜a｜黄相排.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜b｜绿相排.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜c｜红相排.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜叠片端面的层间线.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜深色母排背板.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜深蓝喷涂钢｜侧板.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜深蓝喷涂钢｜夹件.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜环氧浇注｜内壁.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜环氧浇注｜圆角端口.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜环氧浇注｜高压外绕组.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜硅钢叠片 · 0.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜硅钢叠片 · 1.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜硅钢叠片 · 2.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜硅钢叠片 · 3.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜端子白色标记.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜箔绕导体｜层间暗纹.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜箔绕导体｜浅色层纹.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜箔绕导体｜色彩示意.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 保护接地绿
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 安全橙
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 操作红
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 深孔内影
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 裸铜端接
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 钝化钢
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 阳极氧化铝
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜精模 · 高对比丝印
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜红棕绝缘压块.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜绝缘筒｜玻纤色示意.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜警示黄.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜连接螺栓｜镀层示意.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜base｜银灰端子接触面.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜标志深灰.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜环氧浇注｜内壁.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜环氧浇注｜圆角端口.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜环氧浇注｜高压外绕组.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜箔绕导体｜层间暗纹.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜箔绕导体｜浅色层纹.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜箔绕导体｜色彩示意.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜绝缘筒｜玻纤色示意.002
+18:45:51 | INFO: Primitives created: 1
+18:45:51 | INFO: Extracting primitive: 开场｜dry_section｜警示黄.002
+18:45:51 | INFO: Primitives created: 1
+18:46:00 | INFO: Finished glTF 2.0 export in 9.718505620956421 s
+
+PRINCIPLE_OK dry 3859704 11083688 391
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

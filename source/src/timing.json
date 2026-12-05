@@ -1,0 +1,326 @@
+{
+  "dry": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 9.25,
+        "end": 10.0
+      },
+      {
+        "start": 10.0,
+        "spoken": 10.46,
+        "speechEnd": 17.83,
+        "end": 19.0
+      },
+      {
+        "start": 19.0,
+        "spoken": 19.46,
+        "speechEnd": 26.87,
+        "end": 27.5
+      },
+      {
+        "start": 27.5,
+        "spoken": 27.96,
+        "speechEnd": 34.77,
+        "end": 36.0
+      },
+      {
+        "start": 36.0,
+        "spoken": 36.4,
+        "speechEnd": 42.24,
+        "end": 44.0
+      }
+    ],
+    "length": 44.0,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "oil": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 7.96,
+        "end": 9.0
+      },
+      {
+        "start": 9.0,
+        "spoken": 9.46,
+        "speechEnd": 16.59,
+        "end": 18.0
+      },
+      {
+        "start": 18.0,
+        "spoken": 18.46,
+        "speechEnd": 26.77,
+        "end": 28.0
+      },
+      {
+        "start": 28.0,
+        "spoken": 28.46,
+        "speechEnd": 35.92,
+        "end": 37.0
+      },
+      {
+        "start": 37.0,
+        "spoken": 37.4,
+        "speechEnd": 45.27,
+        "end": 47.0
+      }
+    ],
+    "length": 47.0,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "kyn28": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 7.22,
+        "end": 8.5
+      },
+      {
+        "start": 8.5,
+        "spoken": 8.96,
+        "speechEnd": 15.0,
+        "end": 16.0
+      },
+      {
+        "start": 16.0,
+        "spoken": 16.46,
+        "speechEnd": 24.87,
+        "end": 25.5
+      },
+      {
+        "start": 25.5,
+        "spoken": 25.96,
+        "speechEnd": 32.73,
+        "end": 34.0
+      },
+      {
+        "start": 34.0,
+        "spoken": 34.4,
+        "speechEnd": 41.39,
+        "end": 43.0
+      }
+    ],
+    "length": 43.0,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "blokset": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 7.85,
+        "end": 9.0
+      },
+      {
+        "start": 9.0,
+        "spoken": 9.46,
+        "speechEnd": 16.37,
+        "end": 17.0
+      },
+      {
+        "start": 17.0,
+        "spoken": 17.46,
+        "speechEnd": 25.99,
+        "end": 27.0
+      },
+      {
+        "start": 27.0,
+        "spoken": 27.46,
+        "speechEnd": 35.15,
+        "end": 36.5
+      },
+      {
+        "start": 36.5,
+        "spoken": 36.9,
+        "speechEnd": 42.89,
+        "end": 44.5
+      }
+    ],
+    "length": 44.5,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "mns": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 7.08,
+        "end": 8.5
+      },
+      {
+        "start": 8.5,
+        "spoken": 8.96,
+        "speechEnd": 15.63,
+        "end": 17.0
+      },
+      {
+        "start": 17.0,
+        "spoken": 17.46,
+        "speechEnd": 23.96,
+        "end": 25.0
+      },
+      {
+        "start": 25.0,
+        "spoken": 25.46,
+        "speechEnd": 30.44,
+        "end": 32.0
+      },
+      {
+        "start": 32.0,
+        "spoken": 32.4,
+        "speechEnd": 39.72,
+        "end": 41.5
+      }
+    ],
+    "length": 41.5,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "mdmax": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 8.13,
+        "end": 9.5
+      },
+      {
+        "start": 9.5,
+        "spoken": 9.96,
+        "speechEnd": 17.08,
+        "end": 18.5
+      },
+      {
+        "start": 18.5,
+        "spoken": 18.96,
+        "speechEnd": 25.03,
+        "end": 26.5
+      },
+      {
+        "start": 26.5,
+        "spoken": 26.96,
+        "speechEnd": 34.14,
+        "end": 35.5
+      },
+      {
+        "start": 35.5,
+        "spoken": 35.9,
+        "speechEnd": 42.58,
+        "end": 44.0
+      }
+    ],
+    "length": 44.0,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "substation": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 8.03,
+        "end": 9.0
+      },
+      {
+        "start": 9.0,
+        "spoken": 9.46,
+        "speechEnd": 15.06,
+        "end": 16.5
+      },
+      {
+        "start": 16.5,
+        "spoken": 16.96,
+        "speechEnd": 24.76,
+        "end": 26.0
+      },
+      {
+        "start": 26.0,
+        "spoken": 26.46,
+        "speechEnd": 32.86,
+        "end": 34.0
+      },
+      {
+        "start": 34.0,
+        "spoken": 34.4,
+        "speechEnd": 41.76,
+        "end": 43.5
+      }
+    ],
+    "length": 43.5,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "dc-charger-120": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 8.05,
+        "end": 9.5
+      },
+      {
+        "start": 9.5,
+        "spoken": 9.96,
+        "speechEnd": 17.33,
+        "end": 18.5
+      },
+      {
+        "start": 18.5,
+        "spoken": 18.96,
+        "speechEnd": 26.87,
+        "end": 27.5
+      },
+      {
+        "start": 27.5,
+        "spoken": 27.96,
+        "speechEnd": 36.47,
+        "end": 37.5
+      },
+      {
+        "start": 37.5,
+        "spoken": 37.9,
+        "speechEnd": 44.47,
+        "end": 46.0
+      }
+    ],
+    "length": 46.0,
+    "voice": "zh-CN-YunyangNeural"
+  },
+  "dc-charger-180": {
+    "cues": [
+      {
+        "start": 0,
+        "spoken": 0.7,
+        "speechEnd": 8.17,
+        "end": 9.5
+      },
+      {
+        "start": 9.5,
+        "spoken": 9.96,
+        "speechEnd": 17.55,
+        "end": 19.0
+      },
+      {
+        "start": 19.0,
+        "spoken": 19.46,
+        "speechEnd": 27.37,
+        "end": 28.0
+      },
+      {
+        "start": 28.0,
+        "spoken": 28.46,
+        "speechEnd": 35.68,
+        "end": 37.0
+      },
+      {
+        "start": 37.0,
+        "spoken": 37.4,
+        "speechEnd": 43.94,
+        "end": 45.5
+      }
+    ],
+    "length": 45.5,
+    "voice": "zh-CN-YunyangNeural"
+  }
+}

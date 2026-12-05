@@ -1,0 +1,23 @@
+00:00.344  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\三相干式变压器 · 原理复检.blend"
+BlenderMCP addon registered
+BLEND_OK dry {'镜头数': 5, '剖面集合物体数': 395, '动画物体数': 77, '灯光数': 9, '音频字节': 616941}
+00:00.422  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\三相油浸式变压器 · 原理复检.blend"
+BLEND_OK oil {'镜头数': 5, '剖面集合物体数': 409, '动画物体数': 74, '灯光数': 9, '音频字节': 658941}
+00:00.547  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\KYN28-12 高压开关柜 · 原理复检.blend"
+BLEND_OK kyn28 {'镜头数': 5, '剖面集合物体数': 114, '动画物体数': 15, '灯光数': 9, '音频字节': 602829}
+00:00.609  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\BlokSeT 低压开关柜 · 原理复检.blend"
+BLEND_OK blokset {'镜头数': 5, '剖面集合物体数': 201, '动画物体数': 28, '灯光数': 9, '音频字节': 623997}
+00:00.766  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\MNS 低压开关柜 · 原理复检.blend"
+BLEND_OK mns {'镜头数': 5, '剖面集合物体数': 181, '动画物体数': 27, '灯光数': 9, '音频字节': 581997}
+00:00.844  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\MDmax 低压开关柜 · 原理复检.blend"
+BLEND_OK mdmax {'镜头数': 5, '剖面集合物体数': 250, '动画物体数': 39, '灯光数': 9, '音频字节': 616941}
+00:00.906  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\箱式变电站 · 原理复检.blend"
+BLEND_OK substation {'镜头数': 5, '剖面集合物体数': 256, '动画物体数': 33, '灯光数': 9, '音频字节': 609885}
+00:00.984  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\直流充电设备 120kW · 原理复检.blend"
+BLEND_OK dc-charger-120 {'镜头数': 5, '剖面集合物体数': 379, '动画物体数': 56, '灯光数': 9, '音频字节': 644829}
+00:01.062  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\直流充电设备 180kW · 原理复检.blend"
+BLEND_OK dc-charger-180 {'镜头数': 5, '剖面集合物体数': 463, '动画物体数': 68, '灯光数': 9, '音频字节': 637773}
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

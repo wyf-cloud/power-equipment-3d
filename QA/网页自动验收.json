@@ -1,0 +1,571 @@
+{
+  "browser": "158.0.8127.38",
+  "rows": [
+    {
+      "mode": "desktop",
+      "key": "dry",
+      "defaultOff": true,
+      "phaseTitles": [
+        "先看整机",
+        "一次侧励磁",
+        "磁通在铁芯内闭合",
+        "先有感应电压，后有负载电流",
+        "独立回路，经铁芯耦合"
+      ],
+      "errors": [],
+      "autoplay": 0.30633333333333335,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 4
+    },
+    {
+      "mode": "desktop",
+      "key": "oil",
+      "defaultOff": true,
+      "phaseTitles": [
+        "整机与散热面",
+        "两侧电路独立，靠磁场耦合",
+        "热油上行，进入上集管",
+        "散热器下行，冷油回流",
+        "电磁路径、冷却路径同屏"
+      ],
+      "errors": [],
+      "autoplay": 0.30366666666666653,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "switchWhilePlaying": true,
+      "networkRequests": 9
+    },
+    {
+      "mode": "desktop",
+      "key": "kyn28",
+      "defaultOff": true,
+      "phaseTitles": [
+        "典型进线柜",
+        "电缆有进线，触头仍分开",
+        "动触头向上，手车不移动",
+        "电缆 → 真空断路器 → 主母排",
+        "重新拉开断口，母排侧熄灭"
+      ],
+      "errors": [],
+      "autoplay": 0.2956666666666665,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 12
+    },
+    {
+      "mode": "desktop",
+      "key": "blokset",
+      "defaultOff": true,
+      "phaseTitles": [
+        "双侧透明观察",
+        "主母排到一次插接件",
+        "起动抽屉里，三极同步闭合",
+        "出线接到电机，剖面内转子转动",
+        "从主母排到电机，一镜查全链"
+      ],
+      "errors": [],
+      "autoplay": 0.29299999999999926,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 15
+    },
+    {
+      "mode": "desktop",
+      "key": "mns",
+      "defaultOff": true,
+      "phaseTitles": [
+        "三处分室",
+        "从母线室取一路电",
+        "F09：三相断路器触桥联动",
+        "独立电缆室引向负载",
+        "三室职责一眼分清"
+      ],
+      "errors": [],
+      "autoplay": 0.29566666666666563,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 18
+    },
+    {
+      "mode": "desktop",
+      "key": "mdmax",
+      "defaultOff": true,
+      "phaseTitles": [
+        "进线、补偿、馈线三列",
+        "框架进线断路器接到主母排",
+        "右列 F08 馈线独立供电",
+        "中列并联电容独立投切",
+        "同一母排，分成两条支路"
+      ],
+      "errors": [],
+      "autoplay": 0.2956666666666674,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 21
+    },
+    {
+      "mode": "desktop",
+      "key": "substation",
+      "defaultOff": true,
+      "phaseTitles": [
+        "一座箱体，三个功能室",
+        "高压环网柜接到变压器高压端",
+        "箱内变压器整机保留",
+        "低压母排分出四路",
+        "高压接入 → 降压 → 低压分配"
+      ],
+      "errors": [],
+      "autoplay": 0.3063333333333329,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 24
+    },
+    {
+      "mode": "desktop",
+      "key": "dc-charger-120",
+      "defaultOff": true,
+      "phaseTitles": [
+        "120 kW 一体式直流充电设备",
+        "交流保护与模块分配",
+        "每个模块完成交流到直流的转换",
+        "直流汇流，经各自输出开关到双枪",
+        "120 kW 是整机功率"
+      ],
+      "errors": [],
+      "autoplay": 0.30366666666666653,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 27
+    },
+    {
+      "mode": "desktop",
+      "key": "dc-charger-180",
+      "defaultOff": true,
+      "phaseTitles": [
+        "180 kW 一体式直流充电设备",
+        "交流保护与模块分配",
+        "每个模块完成交流到直流的转换",
+        "直流汇流，经各自输出开关到双枪",
+        "180 kW 是整机功率"
+      ],
+      "errors": [],
+      "autoplay": 0.29566666666666563,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "switchWhilePlaying": true,
+      "networkRequests": 32
+    },
+    {
+      "mode": "mobile",
+      "key": "dry",
+      "defaultOff": true,
+      "phaseTitles": [
+        "先看整机",
+        "一次侧励磁",
+        "磁通在铁芯内闭合",
+        "先有感应电压，后有负载电流",
+        "独立回路，经铁芯耦合"
+      ],
+      "errors": [],
+      "autoplay": 0.30633333333333335,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 4
+    },
+    {
+      "mode": "mobile",
+      "key": "oil",
+      "defaultOff": true,
+      "phaseTitles": [
+        "整机与散热面",
+        "两侧电路独立，靠磁场耦合",
+        "热油上行，进入上集管",
+        "散热器下行，冷油回流",
+        "电磁路径、冷却路径同屏"
+      ],
+      "errors": [],
+      "autoplay": 0.2849999999999997,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "switchWhilePlaying": true,
+      "networkRequests": 9
+    },
+    {
+      "mode": "mobile",
+      "key": "kyn28",
+      "defaultOff": true,
+      "phaseTitles": [
+        "典型进线柜",
+        "电缆有进线，触头仍分开",
+        "动触头向上，手车不移动",
+        "电缆 → 真空断路器 → 主母排",
+        "重新拉开断口，母排侧熄灭"
+      ],
+      "errors": [],
+      "autoplay": 0.3036666666666674,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 12
+    },
+    {
+      "mode": "mobile",
+      "key": "blokset",
+      "defaultOff": true,
+      "phaseTitles": [
+        "双侧透明观察",
+        "主母排到一次插接件",
+        "起动抽屉里，三极同步闭合",
+        "出线接到电机，剖面内转子转动",
+        "从主母排到电机，一镜查全链"
+      ],
+      "errors": [],
+      "autoplay": 0.2956666666666665,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 15
+    },
+    {
+      "mode": "mobile",
+      "key": "mns",
+      "defaultOff": true,
+      "phaseTitles": [
+        "三处分室",
+        "从母线室取一路电",
+        "F09：三相断路器触桥联动",
+        "独立电缆室引向负载",
+        "三室职责一眼分清"
+      ],
+      "errors": [],
+      "autoplay": 0.2956666666666665,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 18
+    },
+    {
+      "mode": "mobile",
+      "key": "mdmax",
+      "defaultOff": true,
+      "phaseTitles": [
+        "进线、补偿、馈线三列",
+        "框架进线断路器接到主母排",
+        "右列 F08 馈线独立供电",
+        "中列并联电容独立投切",
+        "同一母排，分成两条支路"
+      ],
+      "errors": [],
+      "autoplay": 0.29566666666666563,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 21
+    },
+    {
+      "mode": "mobile",
+      "key": "substation",
+      "defaultOff": true,
+      "phaseTitles": [
+        "一座箱体，三个功能室",
+        "高压环网柜接到变压器高压端",
+        "箱内变压器整机保留",
+        "低压母排分出四路",
+        "高压接入 → 降压 → 低压分配"
+      ],
+      "errors": [],
+      "autoplay": 0.2956666666666674,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 24
+    },
+    {
+      "mode": "mobile",
+      "key": "dc-charger-120",
+      "defaultOff": true,
+      "phaseTitles": [
+        "120 kW 一体式直流充电设备",
+        "交流保护与模块分配",
+        "每个模块完成交流到直流的转换",
+        "直流汇流，经各自输出开关到双枪",
+        "120 kW 是整机功率"
+      ],
+      "errors": [],
+      "autoplay": 0.29566666666666563,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 27
+    },
+    {
+      "mode": "mobile",
+      "key": "dc-charger-180",
+      "defaultOff": true,
+      "phaseTitles": [
+        "180 kW 一体式直流充电设备",
+        "交流保护与模块分配",
+        "每个模块完成交流到直流的转换",
+        "直流汇流，经各自输出开关到双枪",
+        "180 kW 是整机功率"
+      ],
+      "errors": [],
+      "autoplay": 0.2956666666666674,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "switchWhilePlaying": true,
+      "networkRequests": 32
+    },
+    {
+      "mode": "offline",
+      "key": "dry",
+      "defaultOff": true,
+      "phaseTitles": [
+        "先看整机",
+        "一次侧励磁",
+        "磁通在铁芯内闭合",
+        "先有感应电压，后有负载电流",
+        "独立回路，经铁芯耦合"
+      ],
+      "errors": [],
+      "autoplay": 0.28500000000000003,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "oil",
+      "defaultOff": true,
+      "phaseTitles": [
+        "整机与散热面",
+        "两侧电路独立，靠磁场耦合",
+        "热油上行，进入上集管",
+        "散热器下行，冷油回流",
+        "电磁路径、冷却路径同屏"
+      ],
+      "errors": [],
+      "autoplay": 0.28500000000000036,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "switchWhilePlaying": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "kyn28",
+      "defaultOff": true,
+      "phaseTitles": [
+        "典型进线柜",
+        "电缆有进线，触头仍分开",
+        "动触头向上，手车不移动",
+        "电缆 → 真空断路器 → 主母排",
+        "重新拉开断口，母排侧熄灭"
+      ],
+      "errors": [],
+      "autoplay": 0.2929999999999997,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "blokset",
+      "defaultOff": true,
+      "phaseTitles": [
+        "双侧透明观察",
+        "主母排到一次插接件",
+        "起动抽屉里，三极同步闭合",
+        "出线接到电机，剖面内转子转动",
+        "从主母排到电机，一镜查全链"
+      ],
+      "errors": [],
+      "autoplay": 0.28499999999999925,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "mns",
+      "defaultOff": true,
+      "phaseTitles": [
+        "三处分室",
+        "从母线室取一路电",
+        "F09：三相断路器触桥联动",
+        "独立电缆室引向负载",
+        "三室职责一眼分清"
+      ],
+      "errors": [],
+      "autoplay": 0.30366666666666653,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "mdmax",
+      "defaultOff": true,
+      "phaseTitles": [
+        "进线、补偿、馈线三列",
+        "框架进线断路器接到主母排",
+        "右列 F08 馈线独立供电",
+        "中列并联电容独立投切",
+        "同一母排，分成两条支路"
+      ],
+      "errors": [],
+      "autoplay": 0.29299999999999926,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "substation",
+      "defaultOff": true,
+      "phaseTitles": [
+        "一座箱体，三个功能室",
+        "高压环网柜接到变压器高压端",
+        "箱内变压器整机保留",
+        "低压母排分出四路",
+        "高压接入 → 降压 → 低压分配"
+      ],
+      "errors": [],
+      "autoplay": 0.29299999999999926,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "dc-charger-120",
+      "defaultOff": true,
+      "phaseTitles": [
+        "120 kW 一体式直流充电设备",
+        "交流保护与模块分配",
+        "每个模块完成交流到直流的转换",
+        "直流汇流，经各自输出开关到双枪",
+        "120 kW 是整机功率"
+      ],
+      "errors": [],
+      "autoplay": 0.28500000000000014,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "networkRequests": 0
+    },
+    {
+      "mode": "offline",
+      "key": "dc-charger-180",
+      "defaultOff": true,
+      "phaseTitles": [
+        "180 kW 一体式直流充电设备",
+        "交流保护与模块分配",
+        "每个模块完成交流到直流的转换",
+        "直流汇流，经各自输出开关到双枪",
+        "180 kW 是整机功率"
+      ],
+      "errors": [],
+      "autoplay": 0.30366666666666653,
+      "voiceLoaded": true,
+      "audioActive": true,
+      "circuitStates": true,
+      "replay": true,
+      "restored": true,
+      "switchWhilePlaying": true,
+      "networkRequests": 0
+    }
+  ],
+  "regressions": [
+    "desktop: 暂停冻结音画、继续恢复、配音开关",
+    "desktop: 资源请求失败、展示状态保留、再次开启成功",
+    "desktop: 载入期间换机型后，过期加载未覆盖新机型",
+    "desktop: 爆炸展开值、侧面视角、部件名称开关恢复；Escape 有效",
+    "desktop: 自动旋转暂停、恢复",
+    "desktop: bs_drawer_08 抽屉探索恢复、演示中可直接换机型",
+    "desktop: mns_drawer_09 抽屉探索恢复、演示中可直接换机型",
+    "desktop: mdmax_feeder_08 抽屉探索恢复、演示中可直接换机型",
+    "mobile: 暂停冻结音画、继续恢复、配音开关",
+    "mobile: 资源请求失败、展示状态保留、再次开启成功",
+    "mobile: 载入期间换机型后，过期加载未覆盖新机型",
+    "mobile: 爆炸展开值、侧面视角、部件名称开关恢复；Escape 有效",
+    "mobile: 自动旋转暂停、恢复",
+    "mobile: bs_drawer_08 抽屉探索恢复、演示中可直接换机型",
+    "mobile: mns_drawer_09 抽屉探索恢复、演示中可直接换机型",
+    "mobile: mdmax_feeder_08 抽屉探索恢复、演示中可直接换机型",
+    "offline: 暂停冻结音画、继续恢复、配音开关"
+  ],
+  "errors": []
+}

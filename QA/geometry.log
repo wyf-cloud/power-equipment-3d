@@ -1,0 +1,23 @@
+00:00.343  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\三相干式变压器 · 原理复检.blend"
+BlenderMCP addon registered
+GEOMETRY_OK dry {'源文件触点极数': 3, '触点状态采样': 12, '示意触面差值绝对误差上限': 1e-08, '落入钢芯剖面投影的磁通箭头数': 28}
+00:00.437  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\三相油浸式变压器 · 原理复检.blend"
+GEOMETRY_OK oil {'源文件触点极数': 0, '触点状态采样': 0, '示意触面差值绝对误差上限': 0, '落入钢芯剖面投影的磁通箭头数': 28}
+00:00.546  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\KYN28-12 高压开关柜 · 原理复检.blend"
+GEOMETRY_OK kyn28 {'源文件触点极数': 3, '触点状态采样': 21, '示意触面差值绝对误差上限': 1e-08, '落入钢芯剖面投影的磁通箭头数': 0}
+00:00.625  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\BlokSeT 低压开关柜 · 原理复检.blend"
+GEOMETRY_OK blokset {'源文件触点极数': 3, '触点状态采样': 12, '示意触面差值绝对误差上限': 1e-08, '落入钢芯剖面投影的磁通箭头数': 0}
+00:00.781  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\MNS 低压开关柜 · 原理复检.blend"
+GEOMETRY_OK mns {'源文件触点极数': 3, '触点状态采样': 12, '示意触面差值绝对误差上限': 1e-08, '落入钢芯剖面投影的磁通箭头数': 0}
+00:00.859  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\MDmax 低压开关柜 · 原理复检.blend"
+GEOMETRY_OK mdmax {'源文件触点极数': 9, '触点状态采样': 36, '示意触面差值绝对误差上限': 1e-08, '落入钢芯剖面投影的磁通箭头数': 0}
+00:00.953  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\箱式变电站 · 原理复检.blend"
+GEOMETRY_OK substation {'源文件触点极数': 3, '触点状态采样': 12, '示意触面差值绝对误差上限': 1e-08, '落入钢芯剖面投影的磁通箭头数': 0}
+00:01.015  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\直流充电设备 120kW · 原理复检.blend"
+GEOMETRY_OK dc-charger-120 {'源文件触点极数': 7, '触点状态采样': 28, '示意触面差值绝对误差上限': 1.1e-07, '落入钢芯剖面投影的磁通箭头数': 0}
+00:01.140  blend            | Read blend: "<workspace>\工作原理·九款复检重制\Blender\直流充电设备 180kW · 原理复检.blend"
+GEOMETRY_OK dc-charger-180 {'源文件触点极数': 7, '触点状态采样': 28, '示意触面差值绝对误差上限': 1.1e-07, '落入钢芯剖面投影的磁通箭头数': 0}
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

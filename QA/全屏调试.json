@@ -1,0 +1,64 @@
+{
+  "browser": "158.0.8127.38",
+  "rows": [
+    {
+      "variant": "desktop",
+      "model": "dry",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "dc-charger-120",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "dry",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "dc-charger-120",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    }
+  ],
+  "regressions": [],
+  "offlineHttpRequests": null,
+  "errors": []
+}

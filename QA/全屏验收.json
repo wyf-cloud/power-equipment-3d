@@ -1,0 +1,392 @@
+{
+  "browser": "158.0.8127.38",
+  "rows": [
+    {
+      "variant": "desktop",
+      "model": "dry",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "oil",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "kyn28",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "blokset",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "mns",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "mdmax",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "substation",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "dc-charger-120",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "desktop",
+      "model": "dc-charger-180",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "dry",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "oil",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "kyn28",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "blokset",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "mns",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "mdmax",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "substation",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "dc-charger-120",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "compact",
+      "model": "dc-charger-180",
+      "mode": "window",
+      "dimensions": [
+        320,
+        720
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "dry",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "oil",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "kyn28",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "blokset",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "mns",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "mdmax",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "substation",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "dc-charger-120",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    },
+    {
+      "variant": "offline",
+      "model": "dc-charger-180",
+      "mode": "native",
+      "dimensions": [
+        1390,
+        860
+      ],
+      "escape": true,
+      "switch": true,
+      "continuousVoice": true,
+      "originalPanel": true,
+      "adjustmentControls": true
+    }
+  ],
+  "regressions": [
+    "Full screen request denied → window mode; Escape exits fullscreen first; paused time, explosion state and labels are preserved.",
+    "Native fullscreenchange synchronizes the switch when fullscreen ends outside the viewer.",
+    "Basic parameters link exits fullscreen and scrolls to the product specifications.",
+    "Touch landscape: the panel remains operable and MNS F09 drawer exploration stays open after exiting fullscreen.",
+    "Fullscreen charging settings can switch from 120 kW to 180 kW without exiting fullscreen."
+  ],
+  "offlineHttpRequests": 0,
+  "errors": []
+}
